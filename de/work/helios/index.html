@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex, nofollow">
+<title>Projekt Helios, Wolkenerkennung · Varun Kumar Mariserla</title>
+<meta name="description" content="Wolkensegmentierung auf All-Sky-Kamerabildern (U-Net vs. DeepLabv3+, 96,7 % Pixelgenauigkeit) und Wolkenbasishöhe per Stereo-Triangulation. DBU-gefördertes Teamprojekt.">
+<meta name="theme-color" content="#f6f7f4">
+<link rel="canonical" href="https://varunkm1099.github.io/de/work/helios/">
+<link rel="alternate" hreflang="en" href="https://varunkm1099.github.io/work/helios/">
+<link rel="alternate" hreflang="de" href="https://varunkm1099.github.io/de/work/helios/">
+<link rel="alternate" hreflang="x-default" href="https://varunkm1099.github.io/work/helios/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Projekt Helios, Wolkenerkennung · Varun Kumar Mariserla">
+<meta property="og:description" content="Wolkensegmentierung auf All-Sky-Kamerabildern (U-Net vs. DeepLabv3+, 96,7 % Pixelgenauigkeit) und Wolkenbasishöhe per Stereo-Triangulation. DBU-gefördertes Teamprojekt.">
+<meta property="og:url" content="https://varunkm1099.github.io/de/work/helios/">
+<meta property="og:image" content="https://varunkm1099.github.io/assets/og/helios.jpg">
+<meta property="og:locale" content="de_DE">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../../../assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../../assets/css/site.css?v=20261230">
+
+<script type="module" src="../../../assets/js/main.js?v=20261230"></script>
+</head>
+<body class="page-case" data-case="helios">
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<header class="hdr" data-hdr>
+  <div class="hdr__in">
+    <a class="brand" href="../../../de/" aria-label="Varun Kumar Mariserla, Startseite">
+      <span class="brand__mark" aria-hidden="true">VK</span><span class="brand__name">Varun Kumar Mariserla</span>
+    </a>
+    <nav class="hdr__nav" aria-label="Hauptmenü">
+      <a href="../../../de/#work">Projekte</a><a href="../../../de/#journey">Werdegang</a><a href="../../../de/#skills">Skills</a><a href="../../../de/#about">Über mich</a><a href="../../../de/#contact">Kontakt</a>
+    </nav>
+    <div class="hdr__act">
+      <button class="iconbtn" type="button" data-motion-toggle aria-pressed="false" title="Bewegung reduzieren"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg><span class="sr">Bewegung reduzieren</span></button>
+      <div class="lang" role="group" aria-label="Sprache">
+        <a href="../../../work/helios/" hreflang="en" lang="en"  data-lang-link>EN</a>
+        <a href="../../../de/work/helios/" hreflang="de" lang="de" aria-current="true" data-lang-link>DE</a>
+      </div>
+      <a class="btn btn--sm btn--ink" href="../../../Varun_Kumar_Mariserla_CV_DE.pdf" download>Lebenslauf <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v14M6 12l6 6 6-6"/></svg></a>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+  <article>
+    <header class="ch">
+      <div class="wrap">
+        <a class="back mono" href="../../../de/#work">← Alle Projekte</a>
+        <p class="mono kick">Forschungsprojekt · TH Rosenheim · gefördert von der DBU · WS 2024/25</p>
+        <h1>Einer Himmelskamera beibringen, Wolken zu sehen, bevor sie die Solarmodule abdunkeln</h1>
+        <p class="ch__lede">Eine einzige Wolke kann die Leistung einer Solaranlage binnen Minuten um 70 % senken. Unser Team aus sechs Masterstudierenden hat Wolken in All-Sky-Kamerabildern segmentiert, um solche Einbrüche vorherzusehen. Mein Fokus: Auto-Labeling, Wolken-Matching und Wolkenbasishöhe aus zwei Kameras.</p>
+        <dl class="ch__meta"><div><dt>Team</dt><dd>6 Masterstudierende</dd></div><div><dt>Mein Fokus</dt><dd>Wolkenbasishöhe, Auto-Labels, Matching</dd></div><div><dt>Werkzeuge</dt><dd>MATLAB · Image Processing & Deep Learning Toolboxes</dd></div></dl>
+      </div>
+      <div class="wrap"><div class="ch__media" style="view-transition-name: media-helios"><div class="cmp" data-compare style="--pos:50%; aspect-ratio:760/760">
+    <img src="../../../assets/img/projects/helios/pair0_in.jpg" alt="All-Sky-Kamerafoto" width="760" height="760" loading="lazy" decoding="async">
+    <div class="cmp__top"><img src="../../../assets/img/projects/helios/pair0_out.jpg" alt="Segmentierungsmaske: weiß Wolke, grau Himmel, schwarz Sonne und Horizont" width="760" height="760" loading="lazy" decoding="async"></div>
+    <span class="cmp__lab cmp__lab--a mono">Kamera</span><span class="cmp__lab cmp__lab--b mono">Pipeline</span>
+    <span class="cmp__bar" aria-hidden="true"></span>
+    <input type="range" min="0" max="100" value="50" aria-label="Zum Vergleichen schieben: Kamera / Pipeline">
+  </div></div></div>
+      <div class="wrap"><ul class="proof proof--case" role="list"><li><div><span class="proof__n">−70 %</span><span class="proof__l">Einstrahlung in 6 Minuten durch eine Wolke</span></div></li><li><div><span class="proof__n">8.219</span><span class="proof__l">Himmelsbilder aus 5 Tagen analysiert</span></div></li><li><div><span class="proof__n">96,7 %</span><span class="proof__l">mittlere Validierungs-Pixelgenauigkeit, 5-fach</span></div></li><li><div><span class="proof__n">120</span><span class="proof__l">Bilder automatisch in Wolke / Himmel / Sonne gelabelt</span></div></li></ul></div>
+    </header>
+    <section class="cs" >
+      <div class="wrap">
+        <div class="sec__head" data-reveal><p class="mono kick">01 · Das Problem</p><h2>Ein Nachmittag, eine Wolke, 70 % weniger</h2><p class="sec__lede">Scrollen Sie durch den Tag: Kamerabild und gemessene Einstrahlung (Pyranometer, 2-Minuten-Mittel) laufen zusammen.</p></div>
+        <div class="day" data-day data-src="../../../assets/img/projects/helios/day/" data-json="../../../assets/img/projects/helios/day.json" data-reveal>
+          <figure class="day__img"><img src="../../../assets/img/projects/helios/day/1222.jpg" alt="All-Sky-Kamerabild" width="400" height="400"><figcaption class="mono" data-day-time>12:22</figcaption></figure>
+          <div class="day__chart"><svg viewBox="0 0 600 260" preserveAspectRatio="none" role="img" aria-label="Globalstrahlung über den Nachmittag"><path class="day__area" data-day-area d=""/><path class="day__line" data-day-line d=""/><line class="day__cursor" data-day-cursor x1="0" x2="0" y1="0" y2="260"/></svg>
+            <div class="day__read mono"><span data-day-ghi>–</span> W/m²</div>
+            <div class="day__ctl"><button type="button" class="ctl" data-day-play>Abspielen</button><input type="range" min="0" max="54" value="9" data-day-range aria-label="Tageszeit"></div>
+          </div>
+          <p class="note">Kamerabilder alle 6 Minuten. Der langsame Abfall nach 13:00 ist die Novembersonne, die untergeht.</p>
+        </div>
+      </div>
+    </section>
+    <section class="cs cs--alt" >
+      <div class="wrap">
+        <div class="sec__head" data-reveal><p class="mono kick">02 · Labeling im großen Stil</p><h2>Von Rohbildern zu Trainingslabels, automatisch</h2></div>
+        <ol class="flow"><li data-reveal><span class="flow__n mono">01</span><h3>Adaptiver Schwellwert</h3><p>Lokale Schwellwerte gleichen den Helligkeitsabfall zum Horizont aus.</p></li><li data-reveal><span class="flow__n mono">02</span><h3>Kreis und Horizontring</h3><p>Nur die Himmelsscheibe zählt; ein Ring am Rand voller Gebäude und Verzerrung wird ausgeblendet.</p></li><li data-reveal><span class="flow__n mono">03</span><h3>Sonnenmaske</h3><p>Pixel über 90 % der Spitzenhelligkeit werden eine eigene Klasse, damit das Modell Blendung nie als Wolke lernt.</p></li><li data-reveal><span class="flow__n mono">04</span><h3>Als Paar speichern</h3><p>Bild und Maske gehen in einen Trainings-Datastore. Schnelle erste Labels, keine Ground Truth: dünne Wolken nahe der Sonne brauchen eine menschliche Prüfung.</p></li></ol>
+      </div>
+    </section>
+    <section class="cs" >
+      <div class="wrap">
+        <div class="sec__head" data-reveal><p class="mono kick">03 · Deep learning</p><h2>U-Net vs. DeepLabv3+: Detail gegen Kontext</h2><p class="sec__lede">Gleiches Eingangsbild, beide Modelle. Die Validierungs-Pixelgenauigkeit war über fünf Folds stabil (96,4–96,8 %). Ehrliche Einschränkung: Pixelgenauigkeit schmeichelt, wenn Himmel das Bild dominiert; heute würde ich zuerst den IoU je Klasse berichten.</p></div>
+        <div class="duo" data-reveal><figure><img src="../../../assets/img/projects/helios/deeplab_seg.jpg" alt="DeepLabv3+-Segmentierung" loading="lazy" decoding="async" width="584" height="596"><figcaption><b>DeepLabv3+ · ResNet-50</b> glattere, zusammenhängendere Wolken</figcaption></figure><figure><img src="../../../assets/img/projects/helios/unet_seg.jpg" alt="U-Net-Segmentierung" loading="lazy" decoding="async" width="584" height="596"><figcaption><b>U-Net</b> feinere Kanten, mehr Rauschen am Horizont</figcaption></figure></div>
+      </div>
+    </section>
+    <section class="cs cs--alt" >
+      <div class="wrap">
+        <div class="sec__head" data-reveal><p class="mono kick">04 · Mein Projekt</p><h2>Zwei Kameras, eine Wolke, ein Dreieck</h2><p class="sec__lede">Jede Kamera sieht die Wolke unter einem Winkel zum Zenit; mit bekanntem Kameraabstand folgt die Höhe. Bewegen Sie die Regler und sehen Sie, wie ein halbes Grad Kalibrierfehler bei niedrigen, entfernten Wolken viel mehr ausmacht.</p></div>
+        <div class="tri" data-tri data-reveal>
+          <svg viewBox="0 0 600 300" role="img" aria-label="Diagramm der Stereo-Triangulation"><line class="tri__g" x1="0" y1="270" x2="600" y2="270"/><path class="tri__r" data-tri-r1 d=""/><path class="tri__r" data-tri-r2 d=""/><line class="tri__h" data-tri-h x1="0" y1="0" x2="0" y2="0"/><g data-tri-cloud><ellipse cx="0" cy="0" rx="58" ry="19"/><ellipse cx="-26" cy="-10" rx="30" ry="18"/><ellipse cx="22" cy="-15" rx="34" ry="20"/></g><g class="tri__cam" data-tri-c1><rect x="-10" y="-8" width="20" height="10" rx="2"/><text y="22" text-anchor="middle">ASI 1</text></g><g class="tri__cam" data-tri-c2><rect x="-10" y="-8" width="20" height="10" rx="2"/><text y="22" text-anchor="middle">ASI 2</text></g></svg>
+          <div class="tri__ctl">
+            <label>Wolkenhöhe <output class="mono" data-tri-o-h></output><input type="range" min="300" max="4000" step="50" value="1500" data-tri-h-in></label>
+            <label>Wolkenposition <output class="mono" data-tri-o-x></output><input type="range" min="-1000" max="2600" step="50" value="600" data-tri-x-in></label>
+            <label>Kameraabstand B <output class="mono" data-tri-o-b></output><input type="range" min="300" max="2000" step="50" value="1000" data-tri-b-in></label>
+            <dl class="tri__out"><div><dt>θ₁ / θ₂</dt><dd class="mono" data-tri-angles></dd></div><div><dt>Fehler bei 0,5° Abweichung in θ₁</dt><dd class="mono" data-tri-err></dd></div></dl>
+            <p class="note mono">H = B / (tan θ₁ + tan θ₂)</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="cs" >
+      <div class="wrap">
+        <div class="sec__head" data-reveal><p class="mono kick">05 · Lehren</p><h2>Was ich aus Helios in die industrielle Bildverarbeitung mitnahm</h2></div>
+        <div class="cards"><div class="card" data-reveal><h3>Labels sind der Engpass</h3><p>Das Modell war der einfache Teil; gelabelte Daten waren knapp. Labels automatisch zu erzeugen ist die Idee, die ich jetzt bei TRUMPF anwende, wo sie aus CAD kommen.</p></div><div class="card" data-reveal><h3>Erst den Fehlerfall kennen</h3><p>Als Wolke gelesene Sonnenblendung prägte die ganze Pipeline: ein Sonnendetektor, eine Sonnenklasse und ein gelerntes Modell.</p></div><div class="card" data-reveal><h3>Metriken wählen, die scheitern können</h3><p>96,7 % Pixelgenauigkeit klingt gut bei himmeldominierten Bildern. IoU je Klasse und ein zurückgehaltener Tag wären der strengere Test gewesen.</p></div></div><p class="note">Teamprojekt mit fünf Mitstudierenden an der TH Rosenheim, gefördert von der Deutschen Bundesstiftung Umwelt (DBU). Himmelsbilder und Einstrahlungsdaten von der Kamerastation des Projekts.</p>
+      </div>
+    </section>
+    <section class="cs cs--stack"><div class="wrap"><h2 class="sr">Stack</h2><ul class="tags" role="list"><li class="tag">MATLAB</li><li class="tag">Image Processing Toolbox</li><li class="tag">Deep Learning Toolbox</li><li class="tag">U-Net</li><li class="tag">DeepLabv3+ (ResNet-50)</li><li class="tag">HSV / YCbCr</li><li class="tag">Morphologie</li><li class="tag">Stereo-Triangulation</li></ul></div></section>
+  </article>
+  <nav class="pn wrap" aria-label="Weitere Projekte">
+    <a href="../../../de/work/thesis/"><span class="mono">← Zurück</span><b>Masterarbeit</b></a>
+    <a href="../../../de/work/whatsapp/"><span class="mono">Weiter →</span><b>WhatsApp-Assistent</b></a>
+  </nav>
+  <section class="contact contact--mini"><div class="wrap"><h2>Fragen zu diesem Projekt?</h2><p class="sec__lede">Ich erkläre es gern im Detail.</p><div class="cta"><a class="btn btn--acc" href="mailto:varunkumarmariserla@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg> E-Mail schreiben</a><a class="btn btn--line" href="../../../de/#contact">Alle Kontaktwege <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div></section>
+</main>
+<footer class="ftr">
+  <div class="wrap ftr__in">
+    <p>© 2026 Varun Kumar Mariserla · Handgebaut, ohne Cookies und Tracking</p>
+    <nav aria-label="Rechtliches"><a href="../../../de/impressum/">Impressum</a><a href="../../../de/datenschutz/">Datenschutz</a><a href="https://github.com/varunkm1099" rel="me">GitHub</a><a href="https://www.linkedin.com/in/varun-kumar-mariserla-6843201b6" rel="me">LinkedIn</a></nav>
+  </div>
+</footer>
+</body>
+</html>

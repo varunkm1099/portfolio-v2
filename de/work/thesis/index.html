@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex, nofollow">
+<title>Masterarbeit: Knowledge Graph + LLM · Varun Kumar Mariserla</title>
+<meta name="description" content="Ein Neo4j-Knowledge-Graph, mit dem ein LLM PostgreSQL, MongoDB und Elasticsearch ohne gemeinsame Schlüssel abfragt. Methodenebene; die Arbeit ist vertraulich.">
+<meta name="theme-color" content="#f6f7f4">
+<link rel="canonical" href="https://varunkm1099.github.io/de/work/thesis/">
+<link rel="alternate" hreflang="en" href="https://varunkm1099.github.io/work/thesis/">
+<link rel="alternate" hreflang="de" href="https://varunkm1099.github.io/de/work/thesis/">
+<link rel="alternate" hreflang="x-default" href="https://varunkm1099.github.io/work/thesis/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Masterarbeit: Knowledge Graph + LLM · Varun Kumar Mariserla">
+<meta property="og:description" content="Ein Neo4j-Knowledge-Graph, mit dem ein LLM PostgreSQL, MongoDB und Elasticsearch ohne gemeinsame Schlüssel abfragt. Methodenebene; die Arbeit ist vertraulich.">
+<meta property="og:url" content="https://varunkm1099.github.io/de/work/thesis/">
+<meta property="og:image" content="https://varunkm1099.github.io/assets/og/thesis.jpg">
+<meta property="og:locale" content="de_DE">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../../../assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../../assets/css/site.css?v=20261230">
+
+<script type="module" src="../../../assets/js/main.js?v=20261230"></script>
+</head>
+<body class="page-case" data-case="thesis">
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<header class="hdr" data-hdr>
+  <div class="hdr__in">
+    <a class="brand" href="../../../de/" aria-label="Varun Kumar Mariserla, Startseite">
+      <span class="brand__mark" aria-hidden="true">VK</span><span class="brand__name">Varun Kumar Mariserla</span>
+    </a>
+    <nav class="hdr__nav" aria-label="Hauptmenü">
+      <a href="../../../de/#work">Projekte</a><a href="../../../de/#journey">Werdegang</a><a href="../../../de/#skills">Skills</a><a href="../../../de/#about">Über mich</a><a href="../../../de/#contact">Kontakt</a>
+    </nav>
+    <div class="hdr__act">
+      <button class="iconbtn" type="button" data-motion-toggle aria-pressed="false" title="Bewegung reduzieren"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg><span class="sr">Bewegung reduzieren</span></button>
+      <div class="lang" role="group" aria-label="Sprache">
+        <a href="../../../work/thesis/" hreflang="en" lang="en"  data-lang-link>EN</a>
+        <a href="../../../de/work/thesis/" hreflang="de" lang="de" aria-current="true" data-lang-link>DE</a>
+      </div>
+      <a class="btn btn--sm btn--ink" href="../../../Varun_Kumar_Mariserla_CV_DE.pdf" download>Lebenslauf <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v14M6 12l6 6 6-6"/></svg></a>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+  <article>
+    <header class="ch">
+      <div class="wrap">
+        <a class="back mono" href="../../../de/#work">← Alle Projekte</a>
+        <p class="mono kick">Masterarbeit · Dürr · 2026</p>
+        <h1>Ein Knowledge Graph, mit dem ein LLM Datenbanken ohne gemeinsame Schlüssel abfragt</h1>
+        <p class="ch__lede">Ingenieurinnen und Ingenieure stellen Fragen in natürlicher Sprache, deren Antworten über PostgreSQL, MongoDB und Elasticsearch verteilt sind, ohne gemeinsame Schlüssel. Meine Pipeline lässt ein LLM die Abfragen planen, während ein Neo4j-Knowledge-Graph entscheidet, welche Abfragen zulässig sind.</p>
+        <dl class="ch__meta"><div><dt>Rolle</dt><dd>Masterand</dd></div><div><dt>Zeitraum</dt><dd>02/2026 – 07/2026</dd></div><div><dt>Status</dt><dd>Sperrvermerk: nur Methodenebene</dd></div></dl>
+      </div>
+      <div class="wrap"><div class="ch__media" style="view-transition-name: media-thesis"><div class="thx" aria-hidden="true"><div class="thx__q">Frage in natürlicher Sprache</div><div class="thx__arrow"></div><div class="thx__kg"><b>LLM planner</b><span>+ Neo4j Knowledge Graph</span><small>der Graph entscheidet, welche Abfragen zulässig sind</small></div><div class="thx__arrow"></div><div class="thx__dbs"><span>PostgreSQL</span><span>MongoDB</span><span>Elasticsearch</span></div><div class="thx__arrow"></div><div class="thx__q thx__q--a">Antwort mit vollständigem Trace</div></div></div></div>
+      
+    </header>
+    <section class="cs" >
+      <div class="wrap">
+        <div class="sec__head" data-reveal><p class="mono kick">01 · Forschungsfragen</p><h2>Kann Bedeutung einen fehlenden Schlüssel ersetzen?</h2></div>
+        <div class="cards"><div class="card" data-reveal><h3>FF1 · Leistungsfähigkeit</h3><p>Kann ein semantisch fundierter Knowledge Graph Verbindungen zwischen Datenbanken ohne Schemabeziehung abbilden und Multi-Hop-Schlussfolgerungen darüber steuern? Geprüft durch Vergleich der Antworten mit direkt abgefragten Datensätzen.</p></div><div class="card" data-reveal><h3>FF2 · Übertragbarkeit</h3><p>Welche Regeln muss man beim Aufbau eines solchen Graphen für eine neue Domäne befolgen, damit der Ansatz über diese Datenbanken hinaus funktioniert?</p></div></div>
+      </div>
+    </section>
+    <section class="cs cs--alt" >
+      <div class="wrap">
+        <div class="sec__head" data-reveal><p class="mono kick">02 · Pipeline</p><h2>Eine Frage, fünf Phasen</h2></div>
+        <div class="stepper" data-stepper>
+    <div class="stepper__tabs" role="tablist" aria-label="Pipeline-Phasen"><button type="button" role="tab" id="ph-t0" aria-controls="ph-p0" aria-selected="true" tabindex="0"><span class="mono">1</span>Verstehen</button><button type="button" role="tab" id="ph-t1" aria-controls="ph-p1" aria-selected="false" tabindex="-1"><span class="mono">2</span>Planen</button><button type="button" role="tab" id="ph-t2" aria-controls="ph-p2" aria-selected="false" tabindex="-1"><span class="mono">3</span>Prüfen</button><button type="button" role="tab" id="ph-t3" aria-controls="ph-p3" aria-selected="false" tabindex="-1"><span class="mono">4</span>Brücken</button><button type="button" role="tab" id="ph-t4" aria-controls="ph-p4" aria-selected="false" tabindex="-1"><span class="mono">5</span>Antworten</button></div>
+    <div class="stepper__p" role="tabpanel" id="ph-p0" aria-labelledby="ph-t0" ><h3>Verstehen</h3><p>Das LLM extrahiert Absicht, Entitäten und Bedingungen anhand einer kompakten Sicht auf den Graphen.</p></div><div class="stepper__p" role="tabpanel" id="ph-p1" aria-labelledby="ph-t1" hidden><h3>Planen</h3><p>Es schreibt einen geordneten, mehrstufigen Plan mit den konkreten SQL-, Mongo- und Suchabfragen.</p></div><div class="stepper__p" role="tabpanel" id="ph-p2" aria-labelledby="ph-t2" hidden><h3>Prüfen, dann ausführen</h3><p>Jeder Schritt wird vor der Ausführung gegen den Graphen geprüft. Ein Schritt, der etwas nennt, das der Graph nicht deklariert, wird abgelehnt.</p></div><div class="stepper__p" role="tabpanel" id="ph-p3" aria-labelledby="ph-t3" hidden><h3>Brücken übergeben</h3><p>Werte aus einer Datenbank werden zum Filter für die nächste: Kunde, Anlage, Projekt, Dokument-ID.</p></div><div class="stepper__p" role="tabpanel" id="ph-p4" aria-labelledby="ph-t4" hidden><h3>Antworten</h3><p>Das LLM formuliert die Antwort aus den verknüpften Ergebnissen; die Oberfläche zeigt jede Phase.</p></div>
+  </div>
+      </div>
+    </section>
+    <section class="cs" >
+      <div class="wrap">
+        <div class="sec__head" data-reveal><p class="mono kick">03 · Designentscheidungen</p><h2>So gebaut, dass das LLM nichts erfinden kann</h2></div>
+        <div class="cards"><div class="card" data-reveal><h3>Der Graph ist das Regelwerk</h3><p>Einstiegspunkte, Felder, Constraints und Brückenschlüssel liegen in Neo4j. Der Planer liest sie, und ein Validator läuft denselben Graphen ab, um erfundene Tabellen oder Felder zu blockieren.</p></div><div class="card" data-reveal><h3>Erst reparieren, dann neu fragen</h3><p>Liefert ein Schritt nichts, laufen zuerst regelbasierte Varianten aus dem Graphen, ohne LLM-Aufruf. Erst dann bekommt ein LLM-Reparaturschritt ein kleines, festes Budget.</p></div><div class="card" data-reveal><h3>Zwei Einstiege</h3><p>Eine Frage kann bei operativen Datensätzen beginnen und mit Spezifikationen anreichern, oder bei einer technischen Spezifikation beginnen und passende Dateien und Datensätze finden.</p></div></div><aside class="callout" data-reveal><p>Die Arbeit ist bei Dürr vertraulich, daher werden Daten, Ergebnisse und Interna hier nicht veröffentlicht. Im Gespräch erkläre ich den Ansatz gern. Die Idee in öffentlichem Code: mein <a href="https://github.com/varunkm1099/Knowledge_graph---Neo4j">Knowledge-Graph-Q&A-Projekt</a> übersetzt Fragen in natürlicher Sprache in Cypher über einen offenen Industriedatensatz.</p></aside>
+      </div>
+    </section>
+    <section class="cs cs--stack"><div class="wrap"><h2 class="sr">Stack</h2><ul class="tags" role="list"><li class="tag">Neo4j · Cypher</li><li class="tag">Knowledge Graphs</li><li class="tag">PostgreSQL · pgvector</li><li class="tag">MongoDB</li><li class="tag">Elasticsearch</li><li class="tag">SQL Server</li><li class="tag">Azure OpenAI</li><li class="tag">LangChain</li><li class="tag">Streamlit</li><li class="tag">Python</li></ul></div></section>
+  </article>
+  <nav class="pn wrap" aria-label="Weitere Projekte">
+    <a href="../../../de/work/atlas/"><span class="mono">← Zurück</span><b>Atlas</b></a>
+    <a href="../../../de/work/helios/"><span class="mono">Weiter →</span><b>Projekt Helios</b></a>
+  </nav>
+  <section class="contact contact--mini"><div class="wrap"><h2>Fragen zu diesem Projekt?</h2><p class="sec__lede">Ich erkläre es gern im Detail.</p><div class="cta"><a class="btn btn--acc" href="mailto:varunkumarmariserla@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg> E-Mail schreiben</a><a class="btn btn--line" href="../../../de/#contact">Alle Kontaktwege <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div></section>
+</main>
+<footer class="ftr">
+  <div class="wrap ftr__in">
+    <p>© 2026 Varun Kumar Mariserla · Handgebaut, ohne Cookies und Tracking</p>
+    <nav aria-label="Rechtliches"><a href="../../../de/impressum/">Impressum</a><a href="../../../de/datenschutz/">Datenschutz</a><a href="https://github.com/varunkm1099" rel="me">GitHub</a><a href="https://www.linkedin.com/in/varun-kumar-mariserla-6843201b6" rel="me">LinkedIn</a></nav>
+  </div>
+</footer>
+</body>
+</html>

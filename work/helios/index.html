@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex, nofollow">
+<title>Project Helios, cloud detection · Varun Kumar Mariserla</title>
+<meta name="description" content="All-sky camera cloud segmentation (U-Net vs DeepLabv3+, 96.7 % pixel accuracy) and cloud-base height by stereo triangulation. DBU-funded team project.">
+<meta name="theme-color" content="#f6f7f4">
+<link rel="canonical" href="https://varunkm1099.github.io/work/helios/">
+<link rel="alternate" hreflang="en" href="https://varunkm1099.github.io/work/helios/">
+<link rel="alternate" hreflang="de" href="https://varunkm1099.github.io/de/work/helios/">
+<link rel="alternate" hreflang="x-default" href="https://varunkm1099.github.io/work/helios/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Project Helios, cloud detection · Varun Kumar Mariserla">
+<meta property="og:description" content="All-sky camera cloud segmentation (U-Net vs DeepLabv3+, 96.7 % pixel accuracy) and cloud-base height by stereo triangulation. DBU-funded team project.">
+<meta property="og:url" content="https://varunkm1099.github.io/work/helios/">
+<meta property="og:image" content="https://varunkm1099.github.io/assets/og/helios.jpg">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../../assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/site.css?v=20261230">
+
+<script type="module" src="../../assets/js/main.js?v=20261230"></script>
+</head>
+<body class="page-case" data-case="helios">
+<a class="skip" href="#main">Skip to content</a>
+<header class="hdr" data-hdr>
+  <div class="hdr__in">
+    <a class="brand" href="../../" aria-label="Varun Kumar Mariserla, home">
+      <span class="brand__mark" aria-hidden="true">VK</span><span class="brand__name">Varun Kumar Mariserla</span>
+    </a>
+    <nav class="hdr__nav" aria-label="Main">
+      <a href="../../#work">Work</a><a href="../../#journey">Journey</a><a href="../../#skills">Skills</a><a href="../../#about">About</a><a href="../../#contact">Contact</a>
+    </nav>
+    <div class="hdr__act">
+      <button class="iconbtn" type="button" data-motion-toggle aria-pressed="false" title="Reduce motion"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg><span class="sr">Reduce motion</span></button>
+      <div class="lang" role="group" aria-label="Language">
+        <a href="../../work/helios/" hreflang="en" lang="en" aria-current="true" data-lang-link>EN</a>
+        <a href="../../de/work/helios/" hreflang="de" lang="de"  data-lang-link>DE</a>
+      </div>
+      <a class="btn btn--sm btn--ink" href="../../Varun_Kumar_Mariserla_CV_EN.pdf" download>CV <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v14M6 12l6 6 6-6"/></svg></a>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+  <article>
+    <header class="ch">
+      <div class="wrap">
+        <a class="back mono" href="../../#work">← All work</a>
+        <p class="mono kick">Research project · TH Rosenheim · funded by the DBU · winter 2024/25</p>
+        <h1>Teaching a sky camera to see clouds before they dim the solar panels</h1>
+        <p class="ch__lede">One passing cloud can cut a solar plant's output by 70 % within minutes. Our team of six master's students segmented clouds in all-sky camera images to anticipate those drops. My focus: auto-labelling, cloud matching and cloud-base height from two cameras.</p>
+        <dl class="ch__meta"><div><dt>Team</dt><dd>6 master's students</dd></div><div><dt>My focus</dt><dd>cloud-base height, auto-labels, matching</dd></div><div><dt>Tools</dt><dd>MATLAB · Image Processing & Deep Learning Toolboxes</dd></div></dl>
+      </div>
+      <div class="wrap"><div class="ch__media" style="view-transition-name: media-helios"><div class="cmp" data-compare style="--pos:50%; aspect-ratio:760/760">
+    <img src="../../assets/img/projects/helios/pair0_in.jpg" alt="All-sky camera photo" width="760" height="760" loading="lazy" decoding="async">
+    <div class="cmp__top"><img src="../../assets/img/projects/helios/pair0_out.jpg" alt="Segmentation mask: white cloud, grey sky, black sun and horizon" width="760" height="760" loading="lazy" decoding="async"></div>
+    <span class="cmp__lab cmp__lab--a mono">Camera</span><span class="cmp__lab cmp__lab--b mono">Pipeline</span>
+    <span class="cmp__bar" aria-hidden="true"></span>
+    <input type="range" min="0" max="100" value="50" aria-label="Slide to compare: Camera / Pipeline">
+  </div></div></div>
+      <div class="wrap"><ul class="proof proof--case" role="list"><li><div><span class="proof__n">−70 %</span><span class="proof__l">irradiance in 6 minutes from one cloud</span></div></li><li><div><span class="proof__n">8,219</span><span class="proof__l">sky frames over 5 days analysed</span></div></li><li><div><span class="proof__n">96.7 %</span><span class="proof__l">mean validation pixel accuracy, 5-fold</span></div></li><li><div><span class="proof__n">120</span><span class="proof__l">frames auto-labelled into cloud / sky / sun</span></div></li></ul></div>
+    </header>
+    <section class="cs" >
+      <div class="wrap">
+        <div class="sec__head" data-reveal><p class="mono kick">01 · The problem</p><h2>One afternoon, one cloud, a 70 % drop</h2><p class="sec__lede">Scrub through the day: the camera frame and the measured irradiance (pyranometer, 2-minute means) move together.</p></div>
+        <div class="day" data-day data-src="../../assets/img/projects/helios/day/" data-json="../../assets/img/projects/helios/day.json" data-reveal>
+          <figure class="day__img"><img src="../../assets/img/projects/helios/day/1222.jpg" alt="All-sky camera frame" width="400" height="400"><figcaption class="mono" data-day-time>12:22</figcaption></figure>
+          <div class="day__chart"><svg viewBox="0 0 600 260" preserveAspectRatio="none" role="img" aria-label="Global horizontal irradiance over the afternoon"><path class="day__area" data-day-area d=""/><path class="day__line" data-day-line d=""/><line class="day__cursor" data-day-cursor x1="0" x2="0" y1="0" y2="260"/></svg>
+            <div class="day__read mono"><span data-day-ghi>–</span> W/m²</div>
+            <div class="day__ctl"><button type="button" class="ctl" data-day-play>Play</button><input type="range" min="0" max="54" value="9" data-day-range aria-label="Time of day"></div>
+          </div>
+          <p class="note">Camera frames every 6 minutes. The slow decline after 13:00 is the November sun setting.</p>
+        </div>
+      </div>
+    </section>
+    <section class="cs cs--alt" >
+      <div class="wrap">
+        <div class="sec__head" data-reveal><p class="mono kick">02 · Labelling at scale</p><h2>From raw frames to training labels, automatically</h2></div>
+        <ol class="flow"><li data-reveal><span class="flow__n mono">01</span><h3>Adaptive threshold</h3><p>Local thresholds cope with the brightness falling off towards the horizon.</p></li><li data-reveal><span class="flow__n mono">02</span><h3>Circle and horizon ring</h3><p>Only the sky disk counts; a ring at the edge, full of buildings and distortion, is masked out.</p></li><li data-reveal><span class="flow__n mono">03</span><h3>Sun mask</h3><p>Pixels above 90 % of peak brightness become their own class, so the model never learns glare as cloud.</p></li><li data-reveal><span class="flow__n mono">04</span><h3>Save as a pair</h3><p>Frame and mask go to a training datastore. Fast first-pass labels, not ground truth: thin clouds near the sun need a human pass.</p></li></ol>
+      </div>
+    </section>
+    <section class="cs" >
+      <div class="wrap">
+        <div class="sec__head" data-reveal><p class="mono kick">03 · Deep learning</p><h2>U-Net vs DeepLabv3+: detail against context</h2><p class="sec__lede">Same input frame, both models. Validation pixel accuracy was stable across five folds (96.4–96.8 %). Honest caveat: pixel accuracy flatters segmentation when sky dominates the frame; per-class IoU is the number I would report first today.</p></div>
+        <div class="duo" data-reveal><figure><img src="../../assets/img/projects/helios/deeplab_seg.jpg" alt="DeepLabv3+ segmentation" loading="lazy" decoding="async" width="584" height="596"><figcaption><b>DeepLabv3+ · ResNet-50</b> smoother, more coherent clouds</figcaption></figure><figure><img src="../../assets/img/projects/helios/unet_seg.jpg" alt="U-Net segmentation" loading="lazy" decoding="async" width="584" height="596"><figcaption><b>U-Net</b> finer edges, more speckle near the horizon</figcaption></figure></div>
+      </div>
+    </section>
+    <section class="cs cs--alt" >
+      <div class="wrap">
+        <div class="sec__head" data-reveal><p class="mono kick">04 · My project</p><h2>Two cameras, one cloud, a triangle</h2><p class="sec__lede">Each camera sees the cloud at an angle from the zenith; with the distance between the cameras known, the height follows. Move the sliders and watch how a half-degree calibration error matters far more for low, distant clouds.</p></div>
+        <div class="tri" data-tri data-reveal>
+          <svg viewBox="0 0 600 300" role="img" aria-label="Stereo triangulation diagram"><line class="tri__g" x1="0" y1="270" x2="600" y2="270"/><path class="tri__r" data-tri-r1 d=""/><path class="tri__r" data-tri-r2 d=""/><line class="tri__h" data-tri-h x1="0" y1="0" x2="0" y2="0"/><g data-tri-cloud><ellipse cx="0" cy="0" rx="58" ry="19"/><ellipse cx="-26" cy="-10" rx="30" ry="18"/><ellipse cx="22" cy="-15" rx="34" ry="20"/></g><g class="tri__cam" data-tri-c1><rect x="-10" y="-8" width="20" height="10" rx="2"/><text y="22" text-anchor="middle">ASI 1</text></g><g class="tri__cam" data-tri-c2><rect x="-10" y="-8" width="20" height="10" rx="2"/><text y="22" text-anchor="middle">ASI 2</text></g></svg>
+          <div class="tri__ctl">
+            <label>Cloud height <output class="mono" data-tri-o-h></output><input type="range" min="300" max="4000" step="50" value="1500" data-tri-h-in></label>
+            <label>Cloud position <output class="mono" data-tri-o-x></output><input type="range" min="-1000" max="2600" step="50" value="600" data-tri-x-in></label>
+            <label>Camera baseline B <output class="mono" data-tri-o-b></output><input type="range" min="300" max="2000" step="50" value="1000" data-tri-b-in></label>
+            <dl class="tri__out"><div><dt>θ₁ / θ₂</dt><dd class="mono" data-tri-angles></dd></div><div><dt>Error if θ₁ is off by 0.5°</dt><dd class="mono" data-tri-err></dd></div></dl>
+            <p class="note mono">H = B / (tan θ₁ + tan θ₂)</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="cs" >
+      <div class="wrap">
+        <div class="sec__head" data-reveal><p class="mono kick">05 · Lessons</p><h2>What I took from Helios into industrial vision</h2></div>
+        <div class="cards"><div class="card" data-reveal><h3>Labels are the bottleneck</h3><p>The model was the easy part; labelled data was scarce. Generating labels automatically is the idea I now apply at TRUMPF, where labels come from CAD.</p></div><div class="card" data-reveal><h3>Know your failure case first</h3><p>Sun glare read as cloud shaped the whole pipeline: a sun detector, a sun class and a learned model.</p></div><div class="card" data-reveal><h3>Pick metrics that can fail</h3><p>96.7 % pixel accuracy sounds great on sky-dominated frames. Per-class IoU and a held-out day would have been the stricter test.</p></div></div><p class="note">Team project with five fellow master's students at TH Rosenheim, funded by the Deutsche Bundesstiftung Umwelt (DBU). Sky images and irradiance data from the project's camera station.</p>
+      </div>
+    </section>
+    <section class="cs cs--stack"><div class="wrap"><h2 class="sr">Stack</h2><ul class="tags" role="list"><li class="tag">MATLAB</li><li class="tag">Image Processing Toolbox</li><li class="tag">Deep Learning Toolbox</li><li class="tag">U-Net</li><li class="tag">DeepLabv3+ (ResNet-50)</li><li class="tag">HSV / YCbCr</li><li class="tag">Morphology</li><li class="tag">Stereo triangulation</li></ul></div></section>
+  </article>
+  <nav class="pn wrap" aria-label="More projects">
+    <a href="../../work/thesis/"><span class="mono">← Previous</span><b>Master's thesis</b></a>
+    <a href="../../work/whatsapp/"><span class="mono">Next →</span><b>WhatsApp assistant</b></a>
+  </nav>
+  <section class="contact contact--mini"><div class="wrap"><h2>Questions about this project?</h2><p class="sec__lede">I'm happy to walk through it in detail.</p><div class="cta"><a class="btn btn--acc" href="mailto:varunkumarmariserla@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg> Email me</a><a class="btn btn--line" href="../../#contact">All contact options <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div></section>
+</main>
+<footer class="ftr">
+  <div class="wrap ftr__in">
+    <p>© 2026 Varun Kumar Mariserla · Hand-built, no cookies, no trackers</p>
+    <nav aria-label="Legal"><a href="../../impressum/">Impressum</a><a href="../../privacy/">Privacy</a><a href="https://github.com/varunkm1099" rel="me">GitHub</a><a href="https://www.linkedin.com/in/varun-kumar-mariserla-6843201b6" rel="me">LinkedIn</a></nav>
+  </div>
+</footer>
+</body>
+</html>

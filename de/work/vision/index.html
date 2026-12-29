@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex, nofollow">
+<title>Foundation Model zur Aussparungserkennung · Varun Kumar Mariserla</title>
+<meta name="description" content="Ein YOLO11-Detektor für zehn Blechteile, trainiert mit 0 handgezeichneten Labels aus CAD; 55 Minuten Anpassung an neue Teile.">
+<meta name="theme-color" content="#f6f7f4">
+<link rel="canonical" href="https://varunkm1099.github.io/de/work/vision/">
+<link rel="alternate" hreflang="en" href="https://varunkm1099.github.io/work/vision/">
+<link rel="alternate" hreflang="de" href="https://varunkm1099.github.io/de/work/vision/">
+<link rel="alternate" hreflang="x-default" href="https://varunkm1099.github.io/work/vision/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Foundation Model zur Aussparungserkennung · Varun Kumar Mariserla">
+<meta property="og:description" content="Ein YOLO11-Detektor für zehn Blechteile, trainiert mit 0 handgezeichneten Labels aus CAD; 55 Minuten Anpassung an neue Teile.">
+<meta property="og:url" content="https://varunkm1099.github.io/de/work/vision/">
+<meta property="og:image" content="https://varunkm1099.github.io/assets/og/vision.jpg">
+<meta property="og:locale" content="de_DE">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../../../assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../../assets/css/site.css?v=20261230">
+
+<script type="module" src="../../../assets/js/main.js?v=20261230"></script>
+</head>
+<body class="page-case" data-case="vision">
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<header class="hdr" data-hdr>
+  <div class="hdr__in">
+    <a class="brand" href="../../../de/" aria-label="Varun Kumar Mariserla, Startseite">
+      <span class="brand__mark" aria-hidden="true">VK</span><span class="brand__name">Varun Kumar Mariserla</span>
+    </a>
+    <nav class="hdr__nav" aria-label="Hauptmenü">
+      <a href="../../../de/#work">Projekte</a><a href="../../../de/#journey">Werdegang</a><a href="../../../de/#skills">Skills</a><a href="../../../de/#about">Über mich</a><a href="../../../de/#contact">Kontakt</a>
+    </nav>
+    <div class="hdr__act">
+      <button class="iconbtn" type="button" data-motion-toggle aria-pressed="false" title="Bewegung reduzieren"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg><span class="sr">Bewegung reduzieren</span></button>
+      <div class="lang" role="group" aria-label="Sprache">
+        <a href="../../../work/vision/" hreflang="en" lang="en"  data-lang-link>EN</a>
+        <a href="../../../de/work/vision/" hreflang="de" lang="de" aria-current="true" data-lang-link>DE</a>
+      </div>
+      <a class="btn btn--sm btn--ink" href="../../../Varun_Kumar_Mariserla_CV_DE.pdf" download>Lebenslauf <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v14M6 12l6 6 6-6"/></svg></a>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+  <article>
+    <header class="ch">
+      <div class="wrap">
+        <a class="back mono" href="../../../de/#work">← Alle Projekte</a>
+        <p class="mono kick">TRUMPF · Praktikant ML & Computer Vision · seit 09/2026</p>
+        <h1>Ein Foundation Model, das jede Aussparung findet, ohne ein einziges handgezeichnetes Label</h1>
+        <p class="ch__lede">Eine Prüfstation mit bis zu acht Kameras kontrolliert jedes Loch und Langloch eines umgeformten Blechteils. Statt eines Detektors pro Teil habe ich ein YOLO11-Modell auf zehn Teilen trainiert, dessen Labels durch Projektion der CAD-Geometrie in gerenderte Bilder entstehen. Ein neues Teil kommt mit 55 Minuten Fine-Tuning hinzu, ohne ein einziges reales Foto davon.</p>
+        <dl class="ch__meta"><div><dt>Rolle</dt><dd>Praktikant ML & Computer Vision</dd></div><div><dt>Zeitraum</dt><dd>09/2026 – heute</dd></div><div><dt>Stack</dt><dd>YOLO11m · PyTorch · Ultralytics · OpenCV</dd></div></dl>
+      </div>
+      <div class="wrap"><div class="ch__media" style="view-transition-name: media-vision"><div class="cmp" data-compare style="--pos:50%; aspect-ratio:1800/620">
+    <img src="../../../assets/img/projects/vision/beam_photo.jpg" alt="Reales Kamerafoto eines Querträgers, Aussparungen von Hand grün gelabelt" width="1800" height="620" loading="lazy" decoding="async">
+    <div class="cmp__top"><img src="../../../assets/img/projects/vision/beam_render.jpg" alt="Rendering desselben Querträgers, rote Boxen automatisch aus CAD erzeugt" width="1800" height="620" loading="lazy" decoding="async"></div>
+    <span class="cmp__lab cmp__lab--a mono">Reales Foto · Handlabels</span><span class="cmp__lab cmp__lab--b mono">Rendering · Auto-Labels</span>
+    <span class="cmp__bar" aria-hidden="true"></span>
+    <input type="range" min="0" max="100" value="50" aria-label="Zum Vergleichen schieben: Reales Foto · Handlabels / Rendering · Auto-Labels">
+  </div></div></div>
+      <div class="wrap"><ul class="proof proof--case" role="list"><li><div><span class="proof__n">0</span><span class="proof__l">manuelle Labels für 5.000 Trainings-Renderings</span></div></li><li><div><span class="proof__n">90 / 90</span><span class="proof__l">reale Aufnahmen an einem unbekannten Teil bestanden</span></div></li><li><div><span class="proof__n">11×</span><span class="proof__l">schneller angepasst: 55 min statt 10,5 h</span></div></li><li><div><span class="proof__n">−43 %</span><span class="proof__l">Detektor-Jitter ggü. dediziertem Modell</span></div></li></ul></div>
+    </header>
+    <section class="cs" >
+      <div class="wrap">
+        <div class="sec__head" data-reveal><p class="mono kick">01 · Problem</p><h2>Ein Detektor pro Teil skaliert nicht</h2><p class="sec__lede">Die Station fotografiert jedes umgeformte Teil aus kalibrierten Kameras und vermisst jede Aussparung: Ist sie da, an der richtigen Stelle, steckt noch ein Butzen darin? Dahinter steht ein Detektor, der jede Aussparung in jeder Ansicht finden muss.</p></div>
+        <div class="cards"><div class="card" data-reveal><h3>Gelabelte Daten</h3><p>Jede Aussparung in jedem Bild musste markiert werden, von Hand auf realen Fotos oder mit einer Labeling-Pipeline pro Teil.</p></div><div class="card" data-reveal><h3>Trainingszeit</h3><p>Ein Detektor pro Teil oder ein 200-Epochen-Fine-Tuning eines generischen Modells kostete etwa 10,5 GPU-Stunden pro Teil.</p></div><div class="card" data-reveal><h3>Ziel</h3><p>Ein Modell, das schon weiß, wie Aussparungen aussehen, und schnell an ein neues Teil angepasst wird, ohne ein handgelabeltes Bild davon.</p></div></div>
+      </div>
+    </section>
+    <section class="cs cs--alt" >
+      <div class="wrap">
+        <div class="sec__head" data-reveal><p class="mono kick">02 · Ansatz</p><h2>Wer Geometrie und Kamera kennt, bekommt Labels geschenkt</h2><p class="sec__lede">Jede Kamera ist kalibriert und jedes Teil liegt als CAD vor, also lässt sich die Lage jeder Aussparung im gerenderten Bild exakt berechnen. Labels werden zum Nebenprodukt des Renderns. Die 3D-Szene auf der Startseite zeigt dieselbe Projektionsmathematik an einem erfundenen Teil.</p></div>
+        <ol class="flow"><li data-reveal><span class="flow__n mono">01</span><h3>CAD + kalibrierte Kameras</h3><p>Bauteilgeometrie und Kameramodell der Station.</p></li><li data-reveal><span class="flow__n mono">02</span><h3>Rendern</h3><p>Variiertes Licht, Hintergründe und Rauschen.</p></li><li data-reveal><span class="flow__n mono">03</span><h3>Auto-Labeling</h3><p>Konturen in jedes Bild projiziert: 0 manuelle Labels.</p></li><li data-reveal><span class="flow__n mono">04</span><h3>Fundament einmal trainieren</h3><p>YOLO11m auf 10 Teilen, 85 % Renderings + 15 % reale Fotos.</p></li><li data-reveal><span class="flow__n mono">05</span><h3>55 Minuten Fine-Tuning pro neuem Teil</h3><p>20 Epochen, eingefrorenes Backbone, Checkpoint-Mittelung, WiSE-FT-Blending.</p></li></ol><figure class="fig" data-reveal><div class="gal"><figure><img src="../../../assets/img/projects/vision/dome.jpg" alt="Rendering eines synthetischen Teils: Kuppel · 41 Aussparungen" width="560" height="471" loading="lazy" decoding="async"><figcaption class="mono">Kuppel · 41 Aussparungen</figcaption></figure><figure><img src="../../../assets/img/projects/vision/plate.jpg" alt="Rendering eines synthetischen Teils: Platte" width="416" height="225" loading="lazy" decoding="async"><figcaption class="mono">Platte</figcaption></figure><figure><img src="../../../assets/img/projects/vision/hat.jpg" alt="Rendering eines synthetischen Teils: Hutprofil" width="416" height="225" loading="lazy" decoding="async"><figcaption class="mono">Hutprofil</figcaption></figure><figure><img src="../../../assets/img/projects/vision/channel.jpg" alt="Rendering eines synthetischen Teils: U-Profil" width="416" height="225" loading="lazy" decoding="async"><figcaption class="mono">U-Profil</figcaption></figure><figure><img src="../../../assets/img/projects/vision/angle.jpg" alt="Rendering eines synthetischen Teils: Winkel" width="416" height="225" loading="lazy" decoding="async"><figcaption class="mono">Winkel</figcaption></figure></div><figcaption>Fünf der zehn Trainingsteile sind synthetische Teile aus meinem Generator: Kreise, Langlöcher, Sterne, Schlüssellöcher und dünne Schlitze auf flachen, gebogenen und gewölbten Flächen. Eine Aussparung bleibt nur, wenn mindestens zwei Kameras sie klar sehen.</figcaption></figure>
+      </div>
+    </section>
+    <section class="cs" >
+      <div class="wrap">
+        <div class="sec__head" data-reveal><p class="mono kick">03 · Evaluation</p><h2>Stabiler als ein nur dafür gebautes Modell</h2><p class="sec__lede">Testteil, das im Training nie vorkam: 90 reale Aufnahmen mit je 17 Aussparungen, 1.530 Detektionen pro Modell. Eine Aufnahme besteht nur, wenn jede Aussparung gefunden und innerhalb der Toleranz vermessen wird. Jitter ist die Standardabweichung von gemessener Lage und Größe über die 90 Aufnahmen: Er entscheidet, ob eine Messung wiederholbar ist.</p></div>
+        <div class="two">
+          <div data-reveal><h3 class="mini">GPU-Zeit zur Anpassung an ein neues Teil</h3><div class="bars" data-bars><div class="bars__r"><span class="bars__l">Vorher</span><span class="bars__t"><i style="--v:1.000"></i></span><b class="mono">10,5 h</b></div><div class="bars__r hi"><span class="bars__l">Foundation + Fine-Tuning</span><span class="bars__t"><i style="--v:0.087"></i></span><b class="mono">55 min</b></div></div></div>
+          <div data-reveal><h3 class="mini">Detektor-Jitter, kleiner ist besser</h3><div class="bars" data-bars><div class="bars__r"><span class="bars__l">Dediziertes Modell</span><span class="bars__t"><i style="--v:1.000"></i></span><b class="mono">17,3 µm</b></div><div class="bars__r"><span class="bars__l">Foundation + Fine-Tuning</span><span class="bars__t"><i style="--v:0.624"></i></span><b class="mono">10,8 µm</b></div><div class="bars__r hi"><span class="bars__l">+ WiSE-FT-Blending (final)</span><span class="bars__t"><i style="--v:0.572"></i></span><b class="mono">9,9 µm</b></div><p class="note">Mittel aus drei Fine-Tunings mit verschiedenen Seeds. Alle drei Varianten bestanden 90 / 90.</p></div></div>
+        </div>
+        <div class="tablewrap" data-reveal><table><thead><tr><th></th><th>Dediziert</th><th>Foundation + Fine-Tuning</th><th>+ Blending</th></tr></thead><tbody>
+          <tr><th>Bestandene Aufnahmen</th><td>90 / 90</td><td>90 / 90</td><td>90 / 90</td></tr>
+          <tr><th>Jitter nach Verfeinerung</th><td>6.2 µm</td><td>7.0 µm</td><td><b>5.7 µm</b></td></tr>
+          <tr><th>Box IoU</th><td>0.925</td><td>0.951</td><td>0.947</td></tr>
+          <tr><th>Labels des neuen Teils</th><td>nötig</td><td>keine</td><td>keine</td></tr>
+        </tbody></table></div>
+      </div>
+    </section>
+    <section class="cs cs--alt" >
+      <div class="wrap">
+        <div class="sec__head" data-reveal><p class="mono kick">04 · Sorgfalt</p><h2>Eine hinterhältige Zufallszahl</h2><p class="sec__lede">Zwei Trainingsläufe mit identischen Einstellungen ergaben 11,0 µm und 19,5 µm Jitter. Ursache war eine Bibliothek, die beim Import eine Zufallszahl zieht und damit alle späteren Augmentierungen verschiebt. Seitdem wird jedes Rezept über drei Seeds verglichen; so haben 20 Epochen gegen 30 und 50 gewonnen.</p></div>
+        <div class="cards"><div class="card" data-reveal><h3>Ohne Fine-Tuning: noch nicht</h3><p>Das Fundament allein besteht 29 von 90 Aufnahmen; einige Löcher aus einem Kamerawinkel fehlen. Die 55 Minuten Fine-Tuning bleiben nötig.</p></div><div class="card" data-reveal><h3>Bisher ein Testteil</h3><p>Blending wurde an einem sauberen Testteil validiert. Ein zweites ist nötig, bevor es Standard wird.</p></div><div class="card" data-reveal><h3>Vielfalt schlägt Menge</h3><p>Mehr verschiedene Teile helfen mehr als mehr Fotos derselben; der Generator für synthetische Teile ist der Hebel.</p></div></div>
+      </div>
+    </section>
+    <section class="cs cs--stack"><div class="wrap"><h2 class="sr">Stack</h2><ul class="tags" role="list"><li class="tag">YOLO11m</li><li class="tag">HRNet</li><li class="tag">PyTorch</li><li class="tag">Ultralytics</li><li class="tag">OpenCV</li><li class="tag">NumPy</li><li class="tag">CAD-basierte Auto-Annotation</li><li class="tag">Sim-to-real</li><li class="tag">WiSE-FT</li><li class="tag">Checkpoint-Mittelung</li><li class="tag">Multi-Seed-Experimente</li><li class="tag">Azure DevOps CI</li></ul></div></section>
+  </article>
+  <nav class="pn wrap" aria-label="Weitere Projekte">
+    <a href="../../../de/work/whatsapp/"><span class="mono">← Zurück</span><b>WhatsApp-Assistent</b></a>
+    <a href="../../../de/work/atlas/"><span class="mono">Weiter →</span><b>Atlas</b></a>
+  </nav>
+  <section class="contact contact--mini"><div class="wrap"><h2>Fragen zu diesem Projekt?</h2><p class="sec__lede">Ich erkläre es gern im Detail.</p><div class="cta"><a class="btn btn--acc" href="mailto:varunkumarmariserla@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg> E-Mail schreiben</a><a class="btn btn--line" href="../../../de/#contact">Alle Kontaktwege <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div></section>
+</main>
+<footer class="ftr">
+  <div class="wrap ftr__in">
+    <p>© 2026 Varun Kumar Mariserla · Handgebaut, ohne Cookies und Tracking</p>
+    <nav aria-label="Rechtliches"><a href="../../../de/impressum/">Impressum</a><a href="../../../de/datenschutz/">Datenschutz</a><a href="https://github.com/varunkm1099" rel="me">GitHub</a><a href="https://www.linkedin.com/in/varun-kumar-mariserla-6843201b6" rel="me">LinkedIn</a></nav>
+  </div>
+</footer>
+</body>
+</html>

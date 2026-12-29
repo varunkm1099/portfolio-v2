@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex, nofollow">
+<title>Atlas, permission-aware RAG copilot · Varun Kumar Mariserla</title>
+<meta name="description" content="Open-source RAG copilot with citations and document-level permissions: 0 permission leaks, hit@5 1.000, MRR 0.926, every choice backed by an evaluation.">
+<meta name="theme-color" content="#f6f7f4">
+<link rel="canonical" href="https://varunkm1099.github.io/work/atlas/">
+<link rel="alternate" hreflang="en" href="https://varunkm1099.github.io/work/atlas/">
+<link rel="alternate" hreflang="de" href="https://varunkm1099.github.io/de/work/atlas/">
+<link rel="alternate" hreflang="x-default" href="https://varunkm1099.github.io/work/atlas/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Atlas, permission-aware RAG copilot · Varun Kumar Mariserla">
+<meta property="og:description" content="Open-source RAG copilot with citations and document-level permissions: 0 permission leaks, hit@5 1.000, MRR 0.926, every choice backed by an evaluation.">
+<meta property="og:url" content="https://varunkm1099.github.io/work/atlas/">
+<meta property="og:image" content="https://varunkm1099.github.io/assets/og/atlas.jpg">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../../assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/site.css?v=20261230">
+
+<script type="module" src="../../assets/js/main.js?v=20261230"></script>
+</head>
+<body class="page-case" data-case="atlas">
+<a class="skip" href="#main">Skip to content</a>
+<header class="hdr" data-hdr>
+  <div class="hdr__in">
+    <a class="brand" href="../../" aria-label="Varun Kumar Mariserla, home">
+      <span class="brand__mark" aria-hidden="true">VK</span><span class="brand__name">Varun Kumar Mariserla</span>
+    </a>
+    <nav class="hdr__nav" aria-label="Main">
+      <a href="../../#work">Work</a><a href="../../#journey">Journey</a><a href="../../#skills">Skills</a><a href="../../#about">About</a><a href="../../#contact">Contact</a>
+    </nav>
+    <div class="hdr__act">
+      <button class="iconbtn" type="button" data-motion-toggle aria-pressed="false" title="Reduce motion"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg><span class="sr">Reduce motion</span></button>
+      <div class="lang" role="group" aria-label="Language">
+        <a href="../../work/atlas/" hreflang="en" lang="en" aria-current="true" data-lang-link>EN</a>
+        <a href="../../de/work/atlas/" hreflang="de" lang="de"  data-lang-link>DE</a>
+      </div>
+      <a class="btn btn--sm btn--ink" href="../../Varun_Kumar_Mariserla_CV_EN.pdf" download>CV <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v14M6 12l6 6 6-6"/></svg></a>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+  <article>
+    <header class="ch">
+      <div class="wrap">
+        <a class="back mono" href="../../#work">← All work</a>
+        <p class="mono kick">Open-source project · LLMs & RAG · 2026</p>
+        <h1>Atlas: a knowledge copilot that never leaks a document</h1>
+        <p class="ch__lede">Atlas answers employee questions from wikis, PDFs, Word files, diagrams and screenshots, always with citations, and only from documents the asking user may see. Every design choice is backed by a measured evaluation, and the whole stack runs on free resources.</p>
+        <dl class="ch__meta"><div><dt>Role</dt><dd>Sole author</dd></div><div><dt>Code</dt><dd><a href="https://github.com/varunkm1099/atlas">github.com/varunkm1099/atlas</a></dd></div><div><dt>Stack</dt><dd>FastAPI · LangGraph · Qdrant · React</dd></div></dl>
+      </div>
+      <div class="wrap"><div class="ch__media" style="view-transition-name: media-atlas"><div class="pipe pipe--big" aria-hidden="true"><span style="--i:0"><b>1</b>Guard</span><span style="--i:1"><b>2</b>Cache</span><span style="--i:2"><b>3</b>Plan</span><span style="--i:3"><b>4</b>Retrieve</span><span style="--i:4"><b>5</b>Rerank</span><span style="--i:5"><b>6</b>Generate</span><span style="--i:6"><b>7</b>Verify</span></div></div></div>
+      <div class="wrap"><ul class="proof proof--case" role="list"><li><div><span class="proof__n">0</span><span class="proof__l">permission leaks on access-denied questions</span></div></li><li><div><span class="proof__n">100 %</span><span class="proof__l">correct refusals at a 2.7 % false-refusal rate</span></div></li><li><div><span class="proof__n">1.000</span><span class="proof__l">hit@5 on a 45-question golden set</span></div></li><li><div><span class="proof__n">0.926</span><span class="proof__l">MRR with hybrid search + reranker</span></div></li></ul></div>
+    </header>
+    <section class="cs" >
+      <div class="wrap">
+        <div class="sec__head" data-reveal><p class="mono kick">01 · Architecture</p><h2>Seven stages between a question and a cited answer</h2><p class="sec__lede">The agent is a LangGraph state machine. Pick a stage.</p></div>
+        <div class="stepper" data-stepper>
+    <div class="stepper__tabs" role="tablist" aria-label="Pipeline stages"><button type="button" role="tab" id="st-t0" aria-controls="st-p0" aria-selected="true" tabindex="0"><span class="mono">1</span>Guard</button><button type="button" role="tab" id="st-t1" aria-controls="st-p1" aria-selected="false" tabindex="-1"><span class="mono">2</span>Cache</button><button type="button" role="tab" id="st-t2" aria-controls="st-p2" aria-selected="false" tabindex="-1"><span class="mono">3</span>Plan</button><button type="button" role="tab" id="st-t3" aria-controls="st-p3" aria-selected="false" tabindex="-1"><span class="mono">4</span>Retrieve</button><button type="button" role="tab" id="st-t4" aria-controls="st-p4" aria-selected="false" tabindex="-1"><span class="mono">5</span>Rerank</button><button type="button" role="tab" id="st-t5" aria-controls="st-p5" aria-selected="false" tabindex="-1"><span class="mono">6</span>Generate</button><button type="button" role="tab" id="st-t6" aria-controls="st-p6" aria-selected="false" tabindex="-1"><span class="mono">7</span>Verify</button></div>
+    <div class="stepper__p" role="tabpanel" id="st-p0" aria-labelledby="st-t0" ><h3>Guardrails</h3><p>Detects direct and indirect prompt injection before anything reaches a model. Personal data and secrets were already redacted at ingestion.</p></div><div class="stepper__p" role="tabpanel" id="st-p1" aria-labelledby="st-t1" hidden><h3>Semantic cache</h3><p>Similar questions get the cached answer, but the cache is scoped by access rights, so a cached answer never crosses a permission boundary.</p></div><div class="stepper__p" role="tabpanel" id="st-p2" aria-labelledby="st-t2" hidden><h3>Plan</h3><p>Routes the question, rewrites vague phrasing and splits multi-hop questions into sub-queries.</p></div><div class="stepper__p" role="tabpanel" id="st-p3" aria-labelledby="st-t3" hidden><h3>Hybrid retrieval with ACL filter</h3><p>Dense (bge-small), BM25 and CLIP image vectors, fused with reciprocal rank fusion inside Qdrant. Permissions are a pre-filter in every query, not a check afterwards.</p></div><div class="stepper__p" role="tabpanel" id="st-p4" aria-labelledby="st-t4" hidden><h3>Cross-encoder rerank</h3><p>A small cross-encoder reorders the candidates. Its scores can be thresholded, which gives a refusal gate without any LLM call; refused questions are logged as knowledge gaps.</p></div><div class="stepper__p" role="tabpanel" id="st-p5" aria-labelledby="st-t5" hidden><h3>Generate, streamed</h3><p>The answer streams over server-sent events, with images passed to the model. Without an API key, Atlas falls back to cited extractive passages.</p></div><div class="stepper__p" role="tabpanel" id="st-p6" aria-labelledby="st-t6" hidden><h3>Verify citations</h3><p>Checks the answer's citations against the sources actually retrieved for this user.</p></div>
+  </div>
+      </div>
+    </section>
+    <section class="cs cs--alt" >
+      <div class="wrap">
+        <div class="sec__head" data-reveal><p class="mono kick">02 · Evaluation</p><h2>What each retrieval stage adds</h2><p class="sec__lede">45 questions in 9 categories (factual, keyword, table, image, multi-hop, restricted, access-denied, unanswerable…) over 96 documents with realistic hard negatives. Laptop CPU, reproducible with <code>make eval</code>. Small set, so read the numbers as a regression gate, not a benchmark.</p></div>
+        <div class="tablewrap" data-reveal><table><thead><tr><th>Configuration</th><th>hit@5</th><th>MRR</th><th>ACL leaks</th><th>p50</th></tr></thead><tbody>
+          <tr><th>Dense only</th><td>0.919</td><td><span class="ib" style="--v:.835"></span>0.835</td><td>0</td><td>139 ms</td></tr>
+          <tr><th>BM25 only</th><td>1.000</td><td><span class="ib" style="--v:.903"></span>0.903</td><td>0</td><td>118 ms</td></tr>
+          <tr><th>Hybrid (RRF)</th><td>1.000</td><td><span class="ib" style="--v:.909"></span>0.909</td><td>0</td><td>123 ms</td></tr>
+          <tr class="hi"><th>Hybrid + reranker</th><td>1.000</td><td><span class="ib" style="--v:.926"></span><b>0.926</b></td><td>0</td><td>2.06 s</td></tr>
+        </tbody></table><p class="note">The reranker costs about two seconds on a laptop CPU: the price of the calibrated refusal gate.</p></div>
+      </div>
+    </section>
+    <section class="cs" >
+      <div class="wrap">
+        <div class="sec__head" data-reveal><p class="mono kick">03 · Decisions</p><h2>Four decisions the evaluation made for me</h2></div>
+        <div class="cards"><div class="card" data-reveal><h3>Hybrid beats dense</h3><p>Dense-only search missed exact identifiers like error codes; adding BM25 fixed every miss (hit@5 0.919 → 1.000).</p></div><div class="card" data-reveal><h3>A reranker calibrates</h3><p>RRF ranks almost as well, but only a cross-encoder gives scores you can threshold: 100 % correct refusals without an LLM call.</p></div><div class="card" data-reveal><h3>Bigger isn't better</h3><p>A 33M reranker beat a 278M one (MRR 0.926 vs 0.882) at a third of the latency.</p></div><div class="card" data-reveal><h3>Images need OCR</h3><p>CLIP alone couldn't find a label in a floor plan; local OCR fixed it.</p></div></div>
+      </div>
+    </section>
+    <section class="cs cs--alt" >
+      <div class="wrap">
+        <div class="sec__head" data-reveal><p class="mono kick">04 · Engineering</p><h2>Built like a product</h2></div>
+        <div class="cards"><div class="card" data-reveal><h3>One command to run</h3><p>Docker Compose brings up the whole stack, smoke-tested end to end in CI (27 checks).</p></div><div class="card" data-reveal><h3>Quality gate in CI</h3><p>Retrieval metrics must stay above thresholds, or the build fails.</p></div><div class="card" data-reveal><h3>Incremental ingestion</h3><p>A Postgres job queue (SKIP LOCKED); unchanged files are never re-embedded.</p></div><div class="card" data-reveal><h3>MCP server</h3><p>Claude Desktop, Cursor or other agents can search Atlas as the signed-in user, with the same ACLs and audit log.</p></div><div class="card" data-reveal><h3>Knowledge-gap clustering</h3><p>Refused questions are grouped so admins see what documentation is missing.</p></div><div class="card" data-reveal><h3>Observability</h3><p>Prometheus metrics and per-node traces of the agent.</p></div></div>
+      </div>
+    </section>
+    <section class="cs cs--stack"><div class="wrap"><h2 class="sr">Stack</h2><ul class="tags" role="list"><li class="tag">Python</li><li class="tag">FastAPI</li><li class="tag">LangGraph</li><li class="tag">Qdrant</li><li class="tag">BM25 + dense + CLIP</li><li class="tag">Cross-encoder</li><li class="tag">ONNX</li><li class="tag">OCR</li><li class="tag">PostgreSQL</li><li class="tag">React + TypeScript</li><li class="tag">MCP</li><li class="tag">Docker</li><li class="tag">GitHub Actions</li><li class="tag">Prometheus</li></ul></div></section>
+  </article>
+  <nav class="pn wrap" aria-label="More projects">
+    <a href="../../work/vision/"><span class="mono">← Previous</span><b>Vision from CAD</b></a>
+    <a href="../../work/thesis/"><span class="mono">Next →</span><b>Master's thesis</b></a>
+  </nav>
+  <section class="contact contact--mini"><div class="wrap"><h2>Questions about this project?</h2><p class="sec__lede">I'm happy to walk through it in detail.</p><div class="cta"><a class="btn btn--acc" href="mailto:varunkumarmariserla@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg> Email me</a><a class="btn btn--line" href="../../#contact">All contact options <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div></section>
+</main>
+<footer class="ftr">
+  <div class="wrap ftr__in">
+    <p>© 2026 Varun Kumar Mariserla · Hand-built, no cookies, no trackers</p>
+    <nav aria-label="Legal"><a href="../../impressum/">Impressum</a><a href="../../privacy/">Privacy</a><a href="https://github.com/varunkm1099" rel="me">GitHub</a><a href="https://www.linkedin.com/in/varun-kumar-mariserla-6843201b6" rel="me">LinkedIn</a></nav>
+  </div>
+</footer>
+</body>
+</html>

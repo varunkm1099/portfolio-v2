@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex, nofollow">
+<title>WhatsApp lead assistant · Varun Kumar Mariserla</title>
+<meta name="description" content="A WhatsApp assistant that qualifies rental leads and books viewings; facts are checked in code, 88 unit tests, GDPR delete.">
+<meta name="theme-color" content="#f6f7f4">
+<link rel="canonical" href="https://varunkm1099.github.io/work/whatsapp/">
+<link rel="alternate" hreflang="en" href="https://varunkm1099.github.io/work/whatsapp/">
+<link rel="alternate" hreflang="de" href="https://varunkm1099.github.io/de/work/whatsapp/">
+<link rel="alternate" hreflang="x-default" href="https://varunkm1099.github.io/work/whatsapp/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="WhatsApp lead assistant · Varun Kumar Mariserla">
+<meta property="og:description" content="A WhatsApp assistant that qualifies rental leads and books viewings; facts are checked in code, 88 unit tests, GDPR delete.">
+<meta property="og:url" content="https://varunkm1099.github.io/work/whatsapp/">
+<meta property="og:image" content="https://varunkm1099.github.io/assets/og/whatsapp.jpg">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../../assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/site.css?v=20261230">
+
+<script type="module" src="../../assets/js/main.js?v=20261230"></script>
+</head>
+<body class="page-case" data-case="whatsapp">
+<a class="skip" href="#main">Skip to content</a>
+<header class="hdr" data-hdr>
+  <div class="hdr__in">
+    <a class="brand" href="../../" aria-label="Varun Kumar Mariserla, home">
+      <span class="brand__mark" aria-hidden="true">VK</span><span class="brand__name">Varun Kumar Mariserla</span>
+    </a>
+    <nav class="hdr__nav" aria-label="Main">
+      <a href="../../#work">Work</a><a href="../../#journey">Journey</a><a href="../../#skills">Skills</a><a href="../../#about">About</a><a href="../../#contact">Contact</a>
+    </nav>
+    <div class="hdr__act">
+      <button class="iconbtn" type="button" data-motion-toggle aria-pressed="false" title="Reduce motion"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg><span class="sr">Reduce motion</span></button>
+      <div class="lang" role="group" aria-label="Language">
+        <a href="../../work/whatsapp/" hreflang="en" lang="en" aria-current="true" data-lang-link>EN</a>
+        <a href="../../de/work/whatsapp/" hreflang="de" lang="de"  data-lang-link>DE</a>
+      </div>
+      <a class="btn btn--sm btn--ink" href="../../Varun_Kumar_Mariserla_CV_EN.pdf" download>CV <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v14M6 12l6 6 6-6"/></svg></a>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+  <article>
+    <header class="ch">
+      <div class="wrap">
+        <a class="back mono" href="../../#work">← All work</a>
+        <p class="mono kick">Freelance prototype · real estate · 2026</p>
+        <h1>A WhatsApp assistant that qualifies leads and books viewings</h1>
+        <p class="ch__lede">Design rule: the AI never decides facts. Listings, prices, free times and bookings come from data and are checked in code; confirmations are fixed texts.</p>
+        <dl class="ch__meta"><div><dt>Type</dt><dd>Prototype, demo data only</dd></div><div><dt>Stack</dt><dd>n8n · WhatsApp Cloud API · Gemini + Groq</dd></div><div><dt>Tests</dt><dd>88 unit tests</dd></div></dl>
+      </div>
+      <div class="wrap"><div class="ch__media" style="view-transition-name: media-whatsapp"><div class="phone" data-chat aria-label="Example chat with demo data" role="img"><div class="phone__bar"><b>R</b><span>Rental assistant<small>replies instantly</small></span></div><div class="phone__msgs"><p class="in">Hi! I'm looking for a 2-room flat to rent, max €1,300 warm.</p><p class="out">Hi! Two listings match: 2 rooms, 58 m², €1,180 warm, free from 1 Feb; and 2 rooms, 64 m², €1,290 warm, free now. When would you like to move in?</p><p class="in">February. Can I see the first one on Saturday?</p><p class="out">Sure. Free viewing times on Saturday: 11:00 · 11:30 · 14:00</p><p class="in">11:30</p><p class="out ok">Booked ✅ Saturday 11:30. The address and a calendar invite are on their way to you.</p></div></div></div></div>
+      
+    </header>
+    <section class="cs" >
+      <div class="wrap">
+        <div class="sec__head" data-reveal><p class="mono kick">01 · One message</p><h2>What happens with one message</h2></div>
+        <ol class="flow"><li data-reveal><span class="flow__n mono">01</span><h3>Webhook</h3><p>From the WhatsApp Cloud API. Delivery events and duplicates are dropped; a short wait lets quick follow-ups be answered together.</p></li><li data-reveal><span class="flow__n mono">02</span><h3>Context</h3><p>One read of the Google Sheet (listings, agents, scoring) and one free/busy read across all agents' calendars. The last 10 messages serve as memory.</p></li><li data-reveal><span class="flow__n mono">03</span><h3>AI</h3><p>Gemini answers in strict JSON: reply, language, intent, extracted fields, next action. On any error, Groq takes over; unusable output becomes a polite handoff.</p></li><li data-reveal><span class="flow__n mono">04</span><h3>Validate & score</h3><p>Listing IDs, money, dates, emails and slots are verified; the lead score is computed in code, never by the model.</p></li><li data-reveal><span class="flow__n mono">05</span><h3>Act</h3><p>Reply, book (slot re-checked first), cancel, hand off to a human, or delete the person's data (GDPR).</p></li></ol>
+      </div>
+    </section>
+    <section class="cs cs--alt" >
+      <div class="wrap">
+        <div class="sec__head" data-reveal><p class="mono kick">02 · Principles</p><h2>Built to fail safely</h2></div>
+        <div class="cards"><div class="card" data-reveal><h3>Fail safe</h3><p>Every external call has a fallback; when unsure, a human takes over; failures trigger an alert email.</p></div><div class="card" data-reveal><h3>No-code setup</h3><p>Everything client-specific lives in one Google Sheet.</p></div><div class="card" data-reveal><h3>Tested like software</h3><p>Workflow logic lives in plain JavaScript with 88 unit tests; the n8n workflow JSON is generated from it, so nothing is hand-edited in the UI.</p></div><div class="card" data-reveal><h3>Privacy</h3><p>Consent line, delete-my-data, no addresses before a booking, secrets only in credentials.</p></div></div>
+      </div>
+    </section>
+    <section class="cs" >
+      <div class="wrap">
+        <div class="sec__head" data-reveal><p class="mono kick">03 · Honest limits</p><h2>What a prototype is, and what going live would take</h2></div>
+        <div class="cards"><div class="card" data-reveal><h3>Free tiers only</h3><p>Fake data only; production needs a paid or EU-hosted model.</p></div><div class="card" data-reveal><h3>Runs on a laptop</h3><p>Via a tunnel; a migration kit moves it to an always-on VM.</p></div><div class="card" data-reveal><h3>Text only</h3><p>Voice notes and images get a polite "text only" reply.</p></div></div>
+      </div>
+    </section>
+    <section class="cs cs--stack"><div class="wrap"><h2 class="sr">Stack</h2><ul class="tags" role="list"><li class="tag">n8n (Docker)</li><li class="tag">WhatsApp Cloud API</li><li class="tag">Gemini + Groq</li><li class="tag">Google Calendar / Sheets / Gmail</li><li class="tag">OAuth2</li><li class="tag">JavaScript</li><li class="tag">88 unit tests</li></ul></div></section>
+  </article>
+  <nav class="pn wrap" aria-label="More projects">
+    <a href="../../work/helios/"><span class="mono">← Previous</span><b>Project Helios</b></a>
+    <a href="../../work/vision/"><span class="mono">Next →</span><b>Vision from CAD</b></a>
+  </nav>
+  <section class="contact contact--mini"><div class="wrap"><h2>Questions about this project?</h2><p class="sec__lede">I'm happy to walk through it in detail.</p><div class="cta"><a class="btn btn--acc" href="mailto:varunkumarmariserla@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg> Email me</a><a class="btn btn--line" href="../../#contact">All contact options <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div></section>
+</main>
+<footer class="ftr">
+  <div class="wrap ftr__in">
+    <p>© 2026 Varun Kumar Mariserla · Hand-built, no cookies, no trackers</p>
+    <nav aria-label="Legal"><a href="../../impressum/">Impressum</a><a href="../../privacy/">Privacy</a><a href="https://github.com/varunkm1099" rel="me">GitHub</a><a href="https://www.linkedin.com/in/varun-kumar-mariserla-6843201b6" rel="me">LinkedIn</a></nav>
+  </div>
+</footer>
+</body>
+</html>
